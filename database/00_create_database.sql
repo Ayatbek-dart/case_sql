@@ -1,0 +1,1 @@
+CREATE DATABASE real_estate_db WITH ENCODING = 'UTF8' TEMPLATE = template0;
